@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="style.css">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"  integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <img id="preloader" src="Preloader.png">
+    <section id="home">
+    <nav class="navbar navbar-expand-lg fixed-top mynavbar  ">
+        <div class="container-fluid">
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#"></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                       <li class="nav-item">
+                        <a class="nav-link" href="#menu">Items</a>
+                        
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Reviews</a>
+                        
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#abtus">Story</a>
+                    </li>
+                    
+                    <a class="navbar-brand" href="#"> 𝙧𝙤𝙖𝙨𝙩 & 𝙧𝙞𝙩𝙪𝙖𝙡</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#christmas-offers">Offers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                         
+<button id="basketbutton" >
+    <i class="fa-solid fa-cart-shopping"></i>
+    
+</button>
+
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+        <h1 class="hero-title">
+    GOOD COFFEE
+    <br>BETTER MOMENTS
+</h1>
+
+   <img src="homebg.png">
+   <img src="drinkshome.png" id="homedrinks">
+   <div id="homeparagraph" >Rich, smooth, and freshly roasted coffee,<br> crafted from carefully selected beans to <br>make every moment more enjoyable.</div>
+   <div class="home-buttons">
+   <a href="#menu" class="btn-order">
+            Order coffee 
+   </a>
+    <a href="#christmas-offers" class="btn-visitt">Explore the offers</a>
+</div>
+<div id="homenumbers">
+    <div id="cards"><h3 style="font-weight: bold;" id="first">0+</h3><p>Products</p></div>
+    <div id="cards"><h3 style="font-weight: bold;" id="second">0+</h3><p>Flavours</p></div>
+    <div id="cards"><h3 style="font-weight: bold;" id="third">0+</h3><p>Custmor</p></div>
+ </div>
+<img src="pink.png" id="pink">
+</section>
+
+
+<section id="abtus">
+
+    <img src="about1.jpg" class="about-pic pic-one">
+
+    <img src="about2.jpg" class="about-pic pic-two" >
+
+    <div class="about-content">
+
+        <p class="about-label">ABOUT US</p>
+
+        <h1>
+            WE BELIEVE GREAT COFFEE HAS THE POWER
+            TO SLOW DOWN YOUR DAY, BRING PEOPLE
+            TOGETHER, AND TURN EVERYDAY MOMENTS
+            INTO SOMETHING SPECIAL.
+        </h1>
+
+        
+
+    </div>
+    </section>
+    <section id="quotes">
+    <h1 id="titlequote">Quote</h1>
+    <h2 id="quoteText">Click to get a quote</h2>
+    <button id="quotebutton" onclick="Quote.fetchQuote()">New Quote</button>
+    <p id="author"></p>
+   
+</section>
+
+<section class="roast-menu" id="menu">
+
+    
+    <div class="menu-header">
+
+        <div>
+            <p class="small-title">GOOD THINGS. ALWAYS.</p>
+            <h1 >DRINKS &<br> TREATS.</h1>
+        </div>
+
+        <div class="header-right">
+            <div class="purple-squares">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <p>Coffee, donuts, and more...<br>
+            made to make your day sweeter.</p>
+        </div>
+
+    </div>
+
+
+    
+    <div class="products">
+
+        <!-- 1 -->
+        <div class="product-card">
+            <img src="icedcoffee.png" alt="Iced Coffee"  id="icedcoffee">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$4.50</div></span>
+            <h3>ICED COFFEE</h3>
+            <p>Chilled coffee. Bold taste.</p>
+            <p>Golden Classic Bangle </p>
+            <div class="sizes">
+                
+            </div>
+            <button class="cart" >ADD TO CART </button>
+        </div>
+
+      
+        <div class="product-card">
+            <img src="hotcoffee.png" alt="Hot Coffee" id="hotcoffee">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$4.00</div></span>
+            <h3>HOT COFFEE</h3>
+            <p>Classic and comforting.</p>
+            <div class="sizes">
+                
+            </div>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+        
+        <div class="product-card">
+            <img src="caramel.png" alt="Caramel Latte" id="caramel">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$5.50</div></span>
+            <h3>CARAMEL LATTE</h3>
+            <p>Smooth caramel delight.</p>
+            <div class="sizes">
+                
+            </div>
+            <button class="cart">ADD TO CART</button>
+        </div>
+
+       
+        <div class="product-card">
+            <img src="vanillalatte.png" alt="Vanilla Latte" id="vanillalatte">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$5.50</div></span>
+            <h3>VANILLA LATTE</h3>
+            <p>A creamy classic.</p>
+            <div class="sizes">
+                
+            </div>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+       
+        <div class="product-card">
+            <img src="mocha.png" alt="Chocolate Mocha" id="mocha">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$5.50</div></span>
+            <h3>CHOCOLATE MOCHA</h3>
+            <p>Rich chocolate. Smooth coffee.</p>
+            <div class="sizes">
+                
+            </div>
+            <button class="cart">ADD TO CART</button>
+        </div>
+
+        <div class="product-card">
+            <img src="matcha.png" alt="Matcha Latte" id="matcha">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$5.50</div></span>
+            <h3>MATCHA LATTE</h3>
+            <p>Earthy. Refreshing.</p>
+            <div class="sizes">
+
+            </div>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+        <div class="product-card">
+            <img src="strawberry.png" alt="Strawberry Smoothie" id="strawberry">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$5.00</div></span>
+            <h3>STRAWBERRY SMOOTHIE</h3>
+            <p>Fresh and fruity.</p>
+            <div class="sizes">
+               
+            </div>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+       
+        <div class="product-card">
+            <img src="avocado.png" alt="Avocado Smoothie" id="avocado">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$5.50</div></span>
+            <h3>AVOCADO<br> SMOOTHIE</h3>
+            <p>Fresh and delicious.</p>
+            <div class="sizes">
+                
+            </div>
+            <button class="cart">ADD TO CART</button>
+        </div>
+
+       <div class="product-card">
+            <img src="spanish.png" alt="Spanish Latte" id="spanish">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$6.50</div></span>
+            <h3>SPANISH LATTE</h3>
+            <p>Sweet, spiced.</p>
+            <div class="sizes">
+                
+            </div>
+            <button class="cart">ADD TO CART </button>
+        </div>
+         <div class="product-card">
+            <img src="whitemocha.png" alt="WHITE MOCHA" id="whitemocha">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$6.00</div></span>
+            <h3>WHITE MOCHA</h3>
+            <p>Creamy, sweet</p>
+            <div class="sizes">
+                
+            </div>
+            <button class="cart">ADD TO CART </button>
+        </div>
+        <div class="product-card">
+            <img src="chocolate.png" alt="Chocolate Donut" id="chocolate">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$3.50</div></span>
+            <h3>CHOCOLATE DONUT</h3>
+            <p>A sweet classic.</p>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+       
+        <div class="product-card">
+            <img src="cinnamon.png" alt="Cinnamon Roll" id="cinnamon">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$4.50</div></span>
+            <h3>CINNAMON ROLL</h3>
+            <p>Warm and cozy.</p>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+        <div class="product-card">
+            <img src="croissant.png" alt="Croissant" id="croissant">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$4.00</div></span>
+            <h3>CROISSANT</h3>
+            <p>Buttery and flaky.</p>
+            <button class="cart">ADD TO CART</button>
+        </div>
+
+      
+        <div class="product-card">
+            <img src="muffin.png" alt="Blueberry Muffin" id="muffin">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$3.50</div></span>
+            <h3>BLUEBERRY MUFFIN</h3>
+            <p>A burst of flavor.</p>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+        <div class="product-card">
+            <img src="cookie.png" alt="Chocolate Chip Cookie" id="cookie">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$4.50</div></span>
+            <h3>CHOCOLATE CHIP COOKIE</h3>
+            <p>A timeless favorite.</p>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+       
+        <div class="product-card">
+            <img src="brownie.png" alt="Brownie" id="brownie">
+            <span class="price">STARTING AT<br><div id="pricenumber" class="pricenumber">$4.00</div></span>
+            <h3>BROWNIE</h3>
+            <p>Rich and fudgy.</p>
+            <button class="cart">ADD TO CART </button>
+        </div>
+
+        <div class="product-card">
+            <img src="vanilladonut.png" alt="Vanilla Donut" id="vanilladonut">
+            <span class="price">STARTING AT<br> <div id="pricenumber" class="pricenumber">$3.50</div></span>
+            <h3>VANILLA DONUT</h3>
+            <p>Sweet and simple.</p>
+            <button class="cart">ADD TO CART</button>
+        </div>
+
+    </div>
+
+
+    
+    
+
+
+    
+    <div class="checker-footer"></div>
+
+
+</section>
+ 
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="header">
+      <p class="subtitle">CUSTOMER REVIEWS</p>
+      <h2>A FEW WORDS FROM<br>OUR PEOPLE.</h2>
+    </div>
+
+    <div class="main-review">
+      <div class="photo">
+        <img src="customer.jpg" alt="Olivia Carter">
+      </div>
+
+      <div class="content">
+        <div>
+          <div class="stars">★★★★★</div>
+          <div class="quote">
+            “THE COFFEE IS RICH, SMOOTH, AND FULL OF FLAVOR, WITH AN AROMA THAT MAKES EVERY MORNING FEEL SPECIAL. IT HAS QUICKLY BECOME MY FAVORITE PART OF THE DAY, AND I HONESTLY LOOK FORWARD TO EVERY CUP.”
+          </div>
+        </div>
+      </div>
+
+      <div class="author-side">
+        <div>
+          <strong>Olivia Carter</strong>
+          <span>Regular customer</span>
+        </div>
+      </div>
+    </div>
+    
+
+
+   <div id="carouselStacked" class="carousel slide">
+
+  <!-- TOP CONTROLS -->
+  <div class="d-flex justify-content-between align-items-center">
+    <h5 class="mb-0"></h5>
+
+    <div>
+      <button class="btn-icon btn-sm"
+              type="button"
+              data-bs-target="#carouselStacked"
+              data-bs-slide="prev">
+        <span class="carousel-icon-prev"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="btn-icon btn-sm"
+              type="button"
+              data-bs-target="#carouselStacked"
+              data-bs-slide="next">
+        <span class="carousel-icon-next"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+
+  <!-- PUT YOUR CARDS HERE -->
+  <div class="carousel-inner rounded-5">
+
+    <!-- CARD 1 -->
+    <div class="carousel-item active">
+      <div class="card">
+        <div class="user">
+          <img src="emily.jpg" alt="Emily Carter">
+          <div>
+            <strong>Emily Carter</strong>
+            <span>Regular customer</span>
+          </div>
+        </div>
+
+        <p>“Every sip feels fresh, balanced, and beautifully crafted, without being too strong or bitter. It’s the perfect coffee to enjoy while working, relaxing, or simply slowing down.”</p>
+      </div>
+    </div>
+
+
+    <!-- CARD 2 -->
+    <div class="carousel-item">
+      <div class="card">
+        <div class="user">
+          <img src="sophia.jpg" alt="Sophia Martin">
+          <div>
+            <strong>Sophia Martin</strong>
+            <span>Regular customer</span>
+          </div>
+        </div>
+
+        <p>“I absolutely love the smooth taste and rich aroma of this coffee—it feels premium in every way. One cup is enough to turn an ordinary morning into a much better one.”</p>
+      </div>
+    </div>
+
+
+    <!-- CARD 3 -->
+    <div class="carousel-item">
+      <div class="card">
+        <div class="user">
+          <img src="daniel.jpg" alt="Daniel Brooks">
+          <div>
+            <strong>Daniel Brooks</strong>
+            <span>Creative Director</span>
+          </div>
+        </div>
+
+        <p>“From the first sip, I loved how smooth and rich the coffee tasted, with just the right depth of flavor. It’s become my favorite choice for a relaxing break or a productive morning.”</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+  
+  <img src="yellow.png" id="yellow">
+</section>
+<section id="christmas-offers" class="offers">
+    <div class="menu-header2">
+
+        <div id="christmas">
+            
+            <h1 >CHRISTMAS<br> OFFERS.</h1>
+        </div>
+
+       
+
+    </div>
+
+
+<div class="products2">
+
+        
+        <div class="product-card2">
+            <img src="offer1.png" alt="offer"  id="christmasdrink">
+            <span class="price2">
+    HOLIDAY OFFER
+    <span class="price-row">
+        <span class="old-price">$10.50</span>
+        <span id="pricenumber" class="pricenumber">$7.50</span>
+    </span>
+</span>
+            <h3>Gingerbread Latte & Holiday Donut</h3>
+            <p>Spiced gingerbread latte paired with a vanilla-glazed Christmas sprinkle donut.</p>
+            
+            <button class="cart2">ADD TO CART </button>
+        </div>
+
+      
+        <div class="product-card2">
+            <img src="offer2.png" alt="Hot Coffee" id="christmasdrink">
+           <span class="price2">
+    HOLIDAY OFFER
+    <span class="price-row">
+        <span class="old-price">$12.00</span>
+        <span id="pricenumber"  class="pricenumber">$8.00</span>
+    </span>
+</span>
+            <h3>Iced Caramel Toffee & Choc Donut</h3>
+            <p>Iced caramel toffee latte topped with whipped cream and a rich chocolate-caramel holiday donut.</p>
+           
+            <button class="cart2">ADD TO CART </button>
+        </div>
+
+        
+        <div class="product-card2">
+            <img src="offer3.png" alt="Caramel Latte" id="christmasdrink">
+           <span class="price2">
+    HOLIDAY OFFER
+    <span class="price-row">
+        <span class="old-price">$9.50</span>
+        <span id="pricenumber" class="pricenumber">$7.00</span>
+    </span>
+</span>
+            <h3>Peppermint Cocoa & Sweet Treats</h3>
+            <p>Rich peppermint hot chocolate served with candy canes, wrapped mints, and chocolate truffles.</p>
+            
+            <button class="cart2">ADD TO CART</button>
+        </div>
+          <div class="product-card2">
+            <img src="offer4.png" alt="Hot Coffee" id="christmasdrink">
+           <span class="price2">
+    HOLIDAY OFFER
+    <span class="price-row">
+        <span class="old-price">$10.50</span>
+        <span id="pricenumber" class="pricenumber">$7.50</span>
+    </span>
+</span>
+            <h3>Kids Cocoa & Holiday Game Set</h3>
+            <p>Marshmallow hot cocoa with a gingerbread cookie, wooden tic-tac-toe board, and mini reindeer puzzle..</p>
+            
+            <button class="cart2">ADD TO CART </button>
+        </div>
+
+        
+        <div class="product-card2">
+            <img src="offer5.png" alt="Caramel Latte" id="christmasdrink">
+           <span class="price2">
+    HOLIDAY OFFER
+    <span class="price-row">
+        <span class="old-price">$20.50</span>
+        <span id="pricenumber" class="pricenumber">$15.50</span>
+    </span>
+</span>
+            <h3>Iced Peppermint Mocha & Tree Pop</h3>
+            <p>Chilled peppermint mocha paired with a Christmas tree cake pop and keepsake snow globe ornament..</p>
+            
+            <button class="cart2">ADD TO CART</button>
+        </div>
+          <div class="product-card2">
+            <img src="offer6.png" alt="Hot Coffee" id="christmasdrink">
+            <span class="price2">
+    HOLIDAY OFFER
+    <span class="price-row">
+        <span class="old-price">$20.50</span>
+        <span id="pricenumber" class="pricenumber">$15.50</span>
+    </span>
+</span>
+            <h3>Spiced Eggnog & Gingerbread House</h3>
+            <p>Creamy nutmeg eggnog latte served with an iced mini gingerbread house and festive holiday cracker.</p>
+           
+            <button class="cart2">ADD TO CART </button>
+        </div>
+
+</section>
+
+  
+
+   <section class="wheel-section">
+  <h2 id="quoteText">Spin & Win a Coffee Offer!</h2>
+
+  <div class="wheel-wrapper">
+    <div class="wheel-pointer">▼</div>
+    <canvas id="offer-wheel" width="340" height="340"></canvas>
+  </div>
+
+  <button id="spin-btn">SPIN THE WHEEL</button>
+  <p id="wheel-result"></p>
+</section>
+
+
+
+<section id="contact">
+<div id="pics">
+    <img src="contact1.jpg" id="pic">
+    <img src="contact2.jpg" id="pic">
+    <img src="code3.jpg" id="pic">
+</div>
+
+<div class="row text-center" id="contact-text">
+
+    <div class="col-lg-4">
+        <img src="call.jpg" class="rounded-circle" width="140" height="140">
+        <h2 class="fw-normal">Call us</h2>
+        <p>+96171688500</p>
+    </div>
+
+    <div class="col-lg-4">
+        <img src="social.jpg" class="rounded-circle" width="140" height="140">
+        <h2 class="fw-normal">Follow our socials</h2>
+        <p>
+            Instagram: RoastandRitual<br>
+            Facebook: Roast_Ritual
+        </p>
+    </div>
+
+    <div class="col-lg-4">
+        <img src="email.jpg" class="rounded-circle" width="140" height="140">
+        <h2 class="fw-normal">Email us</h2>
+        <p>Roastandritual@gmail.com</p>
+    </div>
+
+</div>
+
+    <h1>Get in Touch </h1>
+
+    <p>We'd love to hear from you! Send us a message.</p>
+
+    <form id="contactForm">
+
+        <div class="input-group">
+
+            <input type="text" id="firstName"
+            placeholder="First Name" required>
+
+            <input type="text" id="lastName"
+            placeholder="Last Name" required>
+
+        </div>
+
+        <div class="input-group">
+
+            <input type="email" id="email"
+            placeholder="Email Address" required>
+
+            <input type="tel" id="phone"
+            placeholder="Phone Number" required>
+
+        </div>
+
+        <textarea id="message"
+        placeholder="Write your message..."
+        required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+<div id="cart-overlay">
+
+    <div id="cart-box">
+
+        <button id="close-cart" type="button"></button>
+
+        <h2>Your Shopping Basket</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-summary">
+
+            <p>
+                Subtotal:
+                <span id="subtotal">$0.00</span>
+            </p>
+
+            <p>
+                Wheel discount:
+                <span id="discount">$0.00</span>
+            </p>
+
+            <h3>
+                Total:
+                <span id="total">$0.00</span>
+            </h3>
+
+        </div>
+
+        <button id="clear-cart" type="button">
+            Clear Cart
+        </button>
+
+        <button id="checkout" type="button">
+            Checkout
+        </button>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    
+</body>
+</html>
