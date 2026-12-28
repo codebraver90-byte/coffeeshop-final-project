@@ -1,0 +1,65 @@
+ Roast & Ritual:Coffee Shop Website
+
+ 1. Project Description
+
+Roast & Ritual is a coffee shop website created to present a variety of drinks, smoothies, desserts, and special offers. It allows visitors to explore the menu, customize their own drink, use a prize wheel, and add products to a shopping basket.
+
+The website is designed with a warm coffee-inspired style to create a welcoming experience for visitors.
+
+2. Technologies Used
+
+- HTML: Used to create the structure and content of the website, including sections, navigation, product cards, and forms.
+- CSS: Used for styling, colors, layouts, backgrounds, animations, transitions, and hover effects.
+- JavaScript:Used to add interactive features such as the shopping basket, prize wheel, drink customization, and animated counters.
+- Bootstrap : Used for the navigation bar, grid system, and customer reviews carousel.
+- Font Awesome 6.7.2: Used to add icons to the website.
+- Google Fonts:Used for the Anton and Plus Jakarta Sans fonts.
+- Local Storage: Used to save basket items and discounts, even after refreshing the page.
+- Fetch API:Used to retrieve random quotes from DummyJSON and prize information from MockAPI.
+- Canvas API:Used to draw the prize wheel.
+- Array Methods:Used `forEach()`, `map()`, `filter()`, and `reduce()` to manage and calculate basket items.
+- WhatsApp Link:Used to open WhatsApp with the contact form information.
+
+3. Setup Instructions
+
+1. Download or copy the project folder to your computer.
+2. Make sure all project files and images are in their correct locations.
+3. Open the project folder.
+4. Open `index.html` in a web browser.
+5. Make sure you have an internet connection so external resources, fonts, and APIs can work correctly.
+
+No additional installation is required.
+
+4. Main Features
+
+- Home page with a welcome section and animated counters.
+- About Us section.
+- Random quote feature using an API.
+- Drinks, smoothies, and desserts menu.
+- Customer reviews carousel.
+- Special Christmas offers.
+- Interactive Spin & Win prize wheel with discounts and gifts.
+- Custom drink builder where visitors can choose toppings for an iced latte.
+- Shopping basket with add, delete, increase, and decrease quantity options.
+- Automatic subtotal and discount calculations.
+- Basket information saved using Local Storage.
+- Contact form that opens WhatsApp with the submitted information.
+
+5. File Structure
+
+
+Roast & Ritual/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+└── images and other assets/
+    ├── home images
+    ├── product images
+    ├── topping images
+    └── decorative images
+
+
+Note:Checkout is currently a demonstration feature. It displays the order summary but does not process real payments.
